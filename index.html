@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive SAR Map - Congo</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="main-header">
+    <h1>Sentinel-1 SAR Explorer</h1>
+    <p class="subtitle">Democratic Republic of Congo</p>
+  </header>
+  <div class="controls-bar">
+    <button id="reset-map" title="Reset Map View">Reset Map</button>
+    <label for="city-select" style="font-weight:500;">Select City:</label>
+    <select id="city-select">
+      <option value="">-- Choose a city --</option>
+      <option value="Kinshasa">Kinshasa</option>
+      <option value="Lubumbashi">Lubumbashi</option>
+      <option value="Goma">Goma</option>
+      <option value="Kisangani">Kisangani</option>
+      <option value="Mbandaka">Mbandaka</option>
+      <option value="Kananga">Kananga</option>
+    </select>
+  </div>
+  <div id="map"></div>
+  <footer class="main-footer">
+    <span>© 2025 Congo SAR Explorer &middot; Powered by <a href="https://asf.alaska.edu/" target="_blank">ASF</a> &amp; <a href="https://leafletjs.com/" target="_blank">Leaflet</a></span>
+  </footer>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
